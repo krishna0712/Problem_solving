@@ -16,3 +16,8 @@ print(fruits)
 
 fruits.pop()
 print(fruits)
+
+# traverse: travelling through the list
+
+for fruit in fruits:
+    print(f"I like {fruit}")
