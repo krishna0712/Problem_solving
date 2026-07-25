@@ -11,3 +11,6 @@ def remove_char():
         
 print("Removing character from a string : ")
 remove_char()
+
+# lesson Learnt: dont try to remove letters instead store the result from n in a new 
+
